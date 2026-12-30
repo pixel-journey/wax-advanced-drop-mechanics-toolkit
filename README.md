@@ -5,6 +5,8 @@
 
 **One-sentence goal:** Show a soft pity line that caps, a hard pity that returns 1 (including the `hardPityAt: 0` footgun), a bonus added to every tier so the chances can sum past 1, and an allowance that floors at 0.
 
+Attempt `99` stays at the soft cap of `0.5`. Attempt `100`, when hard pity is `100`, jumps to `1`. A bonus that would pass `1` is clamped. Using `5` of an allowance of `5` leaves `0`. [NINETY-NINE.md](NINETY-NINE.md).
+
 This is not `atomicdropsx`, not `atomicpacks`, and not a claim. Nothing here reads an NFT or broadcasts.
 
 The longer pity course, with the same cap and the zero-threshold footgun, is already public: [wax-pity-system-and-guaranteed-rewards](https://github.com/pixel-journey/wax-pity-system-and-guaranteed-rewards). This file adds the **unnormalized bonus** and the **remaining allowance**.
